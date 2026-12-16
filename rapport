@@ -9,3 +9,180 @@
 ## 2. Lien vers le dépôt GitHub
 https://github.com/zainebboussak/investigation
 ## 3. Mot-clé découvert pendant l'investigation Adrian Cole
+## 4. Contenu de main.tex
+Latex
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{float}
+\usepackage{amsmath}
+\title{investigation}
+\author{Zaineb Boussak}
+\date{December 2026}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction :}
+At 02:17 on 15 December 2026, an alert inside Research Facility 17 exposed a critical anomaly: four guests were present, all carrying valid identification and claiming to be human, yet one of them is not. Because surface appearances and isolated details can mislead an investigation, this report cross-examines guest records, photographs, medical vitals, access logs, and recovered archives to unmask the non-human guest with hard evidence.
+\section{Guest Profiles and Visual Evidence :}
+\subsection{GUEST 1:}
+\begin{figure}[H]
+\includegraphics[width=0.5\textwidth]{report/images/guest_1.png}
+\caption{Guest 1 -- Daniel Mercer}
+\end{figure}
+\begin{itemize}
+\item Name: Daniel Mercer
+\item Age: 29
+\item Occupation: Mechanical Engineer
+\item Nationality: British
+\item Arrival Time: 00:48
+\item Declared Purpose: Technical consultation
+\item Observation: Guest appeared tense during questioning.
+No prior security incidents were found.
+\\Identity documents were verified.
+\end{itemize}
+\subsection{GUEST 2:}
+\begin{figure}[H]
+\includegraphics[width=0.5\textwidth]{report/images/guest_2.png}
+\caption{Guest 2 -- Elena Moretti}
+\end{figure}
+\begin{itemize}
+\item Name: Elena Moretti
+\item Age: 32
+\item Occupation: Medical Researcher
+\item Nationality: Italian
+\item Arrival Time: 00:53
+\item Declared Purpose: Research meeting
+\item Observation: Guest became emotional during questioning.\\
+Medical credentials were verified.\\
+No irregularities were found in the identification documents.
+\end{itemize}
+\subsection{GUEST 3:}
+\begin{figure}[H]
+\includegraphics[width=0.5\textwidth]{report/images/guest_3.png}
+\caption{Guest 3 -- Adrian Cole}
+\end{figure}
+\begin{itemize}
+\item Name: Adrian Cole
+\item Age: 27
+\item Occupation: Data Analyst
+\item Nationality: Canadian
+\item Arrival Time: 01:06
+\item Declared Purpose: Systems audit
+\item Observation: Guest remained unusually calm during questioning.\\
+Employment history was partially verified.\\
+Several sections of the access record are missing.
+\end{itemize}
+\subsection{GUEST 4:}
+\begin{figure}[H]
+\includegraphics[width=0.5\textwidth]{report/images/guest_4.png}
+\caption{Guest 4 -- Claire Bennett}
+\end{figure}
+\begin{itemize}
+\item Name: Claire Bennett
+\item Age: 41
+\item Occupation: Legal Consultant
+\item Nationality: French
+\item Arrival Time: 01:14
+\item Declared Purpose: Contract review
+\item Observation: Guest cooperated fully with security personnel.\\
+Identification documents were verified.\\
+No previous access to Facility 17 was recorded.
+\end{itemize}
+\section{Medical Data and Biological Deviation Index}
+Following the security incident, all four guests underwent an identical medical examination in Medical Unit B
+conducted by Dr. M. Hayes 
+temperature T (normal range 36.5 °C–37.5 °C), resting pulse P (normal range 60–100 bpm), blood oxygen
+saturation (normal range 95 – 100 ), blood pressure, and blood type—together with the computed Biological 
+Deviation Index (B). \\
+\label{tab:measurments}
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+Guest & Temp. T (°C) & Pulse P (bpm) & Oxygen & Blood &Pressure Blood \\
+\hline
+Guest 1 (Daniel Mercer) & 36.8 & 82 & 98 & 124 / 79 mmHg & O+\\
+\hline
+Guest 2 (Elena Moretti)& 37.1 &  91 & 97 & 131 / 84 mmHg & A+\\
+\hline
+Guest 3 (Adrian Cole) & 35.6 & 48 & 100 & 109 / 68 mmHg & AB-\\
+\hline
+Guest 4 (Claire Bennett) & 36.7 & 76 & 99 & 118 / 74 mmHg & B+\\
+\hline
+\end{tabular}
+\\
+\\
+Now ,we will pass to observations:
+\\
+\\
+\label{tab:observations}
+\begin{tabular}{|c|c|}
+\hline
+Guests & Observations \\
+\hline
+Guest 1 (Daniel Mercer) & Elevated stress response.
+No significant abnormalities detected.\\
+\hline
+Guest 2 (Elena Moretti)& Pulse slightly elevated.
+Patient was visibly distressed during examination.\\
+\hline
+Guest 3 (Adrian Cole) & Guest reported feeling normal and denied dizziness, fatigue or discomfort.\\
+\hline
+Guest 4 (Claire Bennett) & No significant abnormalities detected.\\
+\hline
+\end{tabular}
+\\
+\\
+The Biological Deviation Index is defined as:\\
+$$B = 10\lvert T - 37 \rvert + \lvert P - 80 \rvert$$
+\\
+For each guest:\\
+\begin{itemize}
+    \item {Guest 1:} $B = 10\lvert 36.8 - 37 \rvert + \lvert 82 - 80 \rvert = 4$
+    \item{Guest 2:} $B = 10\lvert 37.1 - 37 \rvert + \lvert 91 - 80 \rvert = 12$
+    \item{Guest 3:} $B = 10\lvert 35.6 - 37 \rvert + \lvert 48 - 80 \rvert = 46$
+    \item{Guest 4:} $B = 10\lvert 36.7 - 37 \rvert + \lvert 76 - 80 \rvert = 7$
+\end{itemize}
+As shown in Table 1, Guests 1, 2, and 4 stay within typical human ranges ($B \le $12), whereas  Guest 3  shows  hypothermia  (T = 35.6 °C) and bradycardia (P = 48 bpm), giving B = 46. Repeated measurements stayed identical, yet Guest 3 reported feeling completely normal.
+\section{Security Access Log and Recovered Archive Analysis:}
+\begin{enumerate}
+\item \textbf{Facility Entry (00:48–01:14):} Guests 1, 2, 3, and 4 entered through Main Entrance A with accepted identity
+badges.
+
+\item \textbf{Authorized Sector Activity (01:26–01:42):} Guest 2 entered Medical Wing B (01:26), Guest 1 entered
+Technical Corridor C (01:31, remaining 9 minutes per Archive Item 4), and Guest 4 entered Conference Room
+3 (01:42)
+\item \textbf{Repeated Unauthorized Access and Biometric Failure at Sector D (01:51–01:57):} At 01:51 and 01:52, Guest
+3 attempted to enter Laboratory Sector D (access denied). Biometric verification was initiated at 01:53 and
+failed at 01:54, followed by a manual security override request at 01:55 and a temporary interruption of the
+Sector D camera feed at 01:57.
+
+\item \textbf{Sector D Exit and  Security Alert (02:01–02:17)}: Guest 3's badge was detected near the Sector D exit at 02:01
+(corroborated by Archive Item 11), before the camera feed was restored at 02:04. While Guests 1, 2, and 4
+returned
+\item \textbf{Biometric Diagnostic Confirmation:}The system note lists unmatched biological
+characteristics among the causes of biometric verification failure, and Archive Item 12 confirms that the
+biometric scanner completed a self-test after the incident without fault, ruling out scanner malfunction.
+
+\end{enumerate}
+\section{Final Conclusion :}
+\textbf{Guest 3 (Adrian Cole) is the non-human guest.}\\
+\\
+\includegraphics[width=0.5\textwidth]{report/images/guest_3.png}
+\\ 
+Cross-referencing the visual records in Figure 1, the clinical measurements and Biological Deviation Index in Table
+1, the guest registry, the security access log, and the recovered archive proves beyond doubt that Guest 3 (Adrian
+Cole) is not human, supported by four independent sources of evidence: 
+\\
+\\
+\begin{enumerate}
+
+\item \textbf{Evidence 1 – Non-Human Physiological Profile} Guest 3 is the only guest with abnormal vitals (35.6 °C and 48 bpm, B = 46), remaining consistent across two checks despite no reported symptoms.
+\item \textbf{Evidence 2 – Failed Biometric Verification with Verified Scanner Integrity }At 01:54, Guest 3 failed biometric authentication in Laboratory Sector D due to unmatched biological traits rather than scanner error, as confirmed by a passed self-test (Archive Item 12).
+
+\item \textbf{Evidence 3 – Unauthorized Sector D Intrusion, Missing Logs and  Behavioral Anomaly}Guest 3 repeatedly tried to enter Laboratory Sector D without authorization (01:51–01:52), triggered a manual override (01:55) right before a camera blackout (01:57), had incomplete access and employment records, and stayed unusually calm during questioning.
+\item \textbf{Evidence 4 – Visual and  Archive Cross-Check }Comparing Figure 1 with the written profiles shows that file names alone are unreliable guest 1 and guest 2 are swapped for Daniel Mercer and Elena Moretti), while medical and biometric data consistently single out Guest 3.
+\end{enumerate}
+
+\end{document}
+
